@@ -1,6 +1,6 @@
 cask "clausedown" do
-  version "0.11.0"
-  sha256 "6854b1b5b56dd8c16c9c25673ab2ab08ca58390f3fa05cfd92c72ee971aeb90c"
+  version "0.12.0"
+  sha256 "154a6c9e2e2216c929a7ece54d5600e8b85f8008ed3f303e839179431444d22b"
 
   url "https://github.com/SHIOZAKI-Shota/ClauseDown/releases/download/v#{version}/ClauseDown-#{version}-arm64.dmg",
       verified: "github.com/SHIOZAKI-Shota/ClauseDown/"
