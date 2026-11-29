@@ -1,8 +1,11 @@
 cask "clausedown" do
-  version "0.12.0"
-  sha256 "154a6c9e2e2216c929a7ece54d5600e8b85f8008ed3f303e839179431444d22b"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://github.com/SHIOZAKI-Shota/ClauseDown/releases/download/v#{version}/ClauseDown-#{version}-arm64.dmg",
+  version "0.12.1"
+  sha256 arm:   "d8f6493000b006bc37ca76e947314a1ee4ed298e614a3a7ebee329f0468bb122",
+         intel: "3e756fa6191ad3cef6384363d3bbe9a4cfb47473d4e8e43134cda27127adc3db"
+
+  url "https://github.com/SHIOZAKI-Shota/ClauseDown/releases/download/v#{version}/ClauseDown-#{version}-#{arch}.dmg",
       verified: "github.com/SHIOZAKI-Shota/ClauseDown/"
   name "ClauseDown"
   desc "Editor for legal documents written in Markdown and managed with Git"
@@ -13,7 +16,6 @@ cask "clausedown" do
     strategy :github_latest
   end
 
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "ClauseDown.app"
