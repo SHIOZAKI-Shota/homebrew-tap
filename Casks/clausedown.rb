@@ -1,9 +1,9 @@
 cask "clausedown" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.14.0"
-  sha256 arm:   "ad253e3dc00ad055b6fa42e4db3db55341ade8e5866039904b83fff0be12759c",
-         intel: "4a3faf255f3e8190d42f927d9ff84c6701535dc0f17923d311a04ce6f46cbc3c"
+  version "0.15.0"
+  sha256 arm:   "827b3dd010cc43102d9848250f445a1452de7adeab35bd0d45466f368d17f252",
+         intel: "f6ebb8f9d4794ecdfa80ebe8d5671ca8752699301a42c1c765abcf7c4d96d9a3"
 
   url "https://github.com/SHIOZAKI-Shota/ClauseDown/releases/download/v#{version}/ClauseDown-#{version}-#{arch}.dmg",
       verified: "github.com/SHIOZAKI-Shota/ClauseDown/"
